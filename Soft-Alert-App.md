@@ -1,5 +1,3 @@
-# Soft Alert App
-
 ## Introdution
 
 This app was developed to my final paper (Trabalho de Conclusão de Curso in portugues) to the course the Technologist in Analysis and Development of Systems (Analise e Desenvolvimento de Sistemas in portuguese) – IFSP Campus Capivari.
