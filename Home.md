@@ -1,0 +1,1 @@
+This app was developed to my final paper (Trabalho de Conclusão de Curso in portugues). In the wiki of this project you will find more informations about this work.
