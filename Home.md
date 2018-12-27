@@ -6,7 +6,7 @@ This app was developed to my final paper (Trabalho de Conclusão de Curso in por
 
 ## Application Context
 
-I would like to write a little about this project, but there is some much information. So, bellow there is the abstract from the final paper to perform the contextualization of the project. If you want more information, I suggest you see the whole document (I'll put the link bellow too).
+I would like to write a little about this project, but there is some much information. So, bellow there is the abstract from the final paper to perform the contextualization of the project. If you want more information, I suggest you see the whole document (I'll put the link bellow).
 
 ### Abstract
 
@@ -15,3 +15,7 @@ The amount and intensity of severe weather events have been intensifying in last
 ### Final Paper
 
 [Final Paper](https://drive.google.com/open?id=1cGi5EM3OlHdp94PbVmiPZ7M6Q-garJWP)
+
+## Application Video
+
+[Application Video (It was used in the application presentation at the college)](https://www.youtube.com/watch?v=8cePqnfDMcY)
